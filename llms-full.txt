@@ -405,6 +405,75 @@ Marks: 13/14 — A 3/3 (diagram complete, labelled, explained), B 2/2, C 3/3 (mu
 
 ---
 
+## Britain needs to cut its mental-health benefits bill (Volume 04 (free guide))
+
+# IB EconLens: Single 1 of 5
+
+**Paper 1 (a) · 10 marks** · **Paper 2** · **IA · 14 marks**
+
+## How to use this single
+
+Read the original first, then work through the guide: what is the argument, how is it built, where is it weakest? Attempt the tasks before reading the model answers.
+
+# Britain needs to cut its mental-health benefits bill
+
+Britain, 25 November 2026 issue.
+
+IB unit: 3.6 Fiscal policy: government spending, taxation, budget deficits and government debt. *Also useful:* 3.4 Macroeconomic objectives — unemployment: one million young people not in work, education or training.
+Best IB use: IA commentary (macro) or Paper 1 essay evidence.
+
+Exam link: trains Paper 1 (a) (10 marks) + Paper 2 data response + IA (macro commentary, 14 marks). Paper 3 not covered by this guide.
+
+What it argues. Britain's benefits bill has grown so fast it threatens the public finances — not because the population is sicker, but because the system pays too many people it was never meant for. The government should tighten eligibility for personal independence payments, above all for mental-health conditions, so support goes only to those most in need.
+
+Before you read. By the end of the decade Britain's government is set to spend 2.4% of GDP — £87 billion — a year on disability and incapacity benefits for people below pension age, up from 1.4% in 2019-20. Britain already has the highest borrowing costs in the G7, and the increase is about what a five-pence rise in the basic rate of income tax would raise. Personal independence payments (PIP), meant to cover the extra living costs caused by a health condition, can be worth up to £195 a week; 39% of claims are for mental-health problems. One million Britons aged 16 to 24 are not in work, education or training; a review of that group promises only £3.6 billion a year by 2036.
+
+Key vocabulary.
+- disability benefits: cash payments to people whose health conditions limit what they can do.
+- personal independence payment (PIP): a benefit to help with the extra costs of living with a health condition, such as heating, taxis or specific foods.
+- fiscal sustainability: whether the government can keep spending at its current level without debt spiralling out of control.
+- eligibility criteria: the rules that decide who qualifies for a benefit.
+- perverse incentives: rewards that push people to behave in ways the policy did not intend — here, to report worse health to receive more cash.
+- bond investors: the people and institutions that lend to the government by buying its debt; if they lose confidence, borrowing costs rise.
+
+How to read it.
+- The article opens with scale: follow each comparison (tax rises, the navy) and ask what it proves.
+- Then it tours two government reviews. For each, ask: does it cut the disability bill, or tackle something else?
+- Finally, it offers two reforms and a warning. For each, ask who gains and who loses.
+
+Reading note: The author builds the argument in three moves. First, scale: the bill has nearly doubled as a share of GDP, and the tax-rise and navy comparisons make the size concrete. Second, diagnosis by elimination: the rise is unusual by international standards, so the pandemic is ruled out and policy design is blamed. Third, the remedy follows: conditions are diagnosed by asking people how they feel, and the cash reward for saying you feel terrible is large. Notice what is asserted rather than proved: the gaming claim rests on incentives, not evidence.
+
+Britain's bill for disability and incapacity benefits has grown so fast that it threatens the public finances — not because the population is sicker, but because the system pays too many people it was never meant for.
+Tasks.
+- A. Paper 1 (a) · 10 marks. Use an AD/AS diagram to explain how a sharp cut in disability benefit payments affects real GDP and the price level in Britain in the short run.
+- B. Paper 2 data response (short answer). The article reports that 39% of PIP claims are for mental-health conditions, and that one in six claimants surveyed said they had incurred no extra costs because of their condition. What do these two figures, taken together, imply about whether PIP is reaching the people it was designed for? Use both figures.
+- C. IA commentary (800 words) — IA · 14 marks. Using this article as your extract, analyse the effects of tightening eligibility for personal independence payments on the British economy, with an AD/AS diagram. Evaluate whether restricting PIP to those most in need is the best way to make the public finances sustainable.
+
+## Model answers (read after attempting the tasks)
+
+Task A model. Cutting disability benefits is a contractionary fiscal policy: lower transfer payments reduce households' disposable income, so consumption (C) falls and aggregate demand shifts left. On an AD/AS diagram, AD shifts from AD1 to AD2 along SRAS, moving the equilibrium from E1 to E2: real GDP falls Y1 to Y2 and the price level falls PL1 to PL2. The fall is likely to be large because recipients have a high marginal propensity to consume, so the multiplier magnifies it.
+
+Marks: 9–10 band — theory fully explained, diagram complete, terminology accurate; an undrawn diagram falls to 7–8.
+
+Task B model. Together the two figures suggest PIP is missing its target in two ways. The 39% share shows mental-health conditions — diagnosed largely by asking people how they feel — now dominate the caseload. The one-in-six figure shows a substantial minority incur no extra costs at all, which is exactly what PIP is meant to cover. Together, they support the claim that payments reach people the benefit was not designed for.
+
+Marks: 4/5 (Paper 2 short answer). Strength: both figures are used and tied to the purpose of PIP. Loses 1 mark: it does not note that five in six do incur extra costs, so the evidence is partial.
+
+Task C model: IA commentary. The key concept is equity: who bears the cost of fixing the public finances, and who gains. The bill is set to reach 2.4% of GDP, up from 1.4% in 2019-20; tightening PIP eligibility puts the adjustment on today's claimants, while lower debt and borrowing costs benefit mainly future taxpayers.
+
+Diagram — AD/AS, Britain. Draw this:
+Axes: real GDP (horizontal), price level (vertical). Curves: downward-sloping AD, upward-sloping SRAS. Shift: AD1 to AD2 (left). Equilibria: E1 to E2. Real GDP falls Y1 to Y2; price level falls PL1 to PL2. Label every axis, curve and point.
+
+On the diagram, cutting benefit payments reduces disposable income, so consumption falls and AD shifts left along SRAS to lower output and a lower price level. The fall in GDP is likely to be large, because claimants have a high marginal propensity to consume, so the multiplier magnifies it. The government gains fiscal space worth about a five-pence rise in the basic rate of income tax.
+
+Equity is where the policy is hardest to defend. Excluding most mental-health conditions would hit people whose conditions are real but hard to verify. Yet doing nothing is not equitable either: rising debt could prompt a bond revolt, forcing hurried cuts and tax rises, with the worst pain borne by the least well-off. Paying on receipts instead would be fairer, since one in six claimants report no extra costs, but costly to run.
+
+Tightening eligibility is defensible as a first step, since 39% of claims are for mental-health conditions. But it does little for the one million young people not in work, education or training, and risks pushing genuine claimants into hardship.
+
+Marks: 12/14 — A 3/3 (diagram complete and explained), B 2/2, C 3/3, D 2/3 (receipts alternative sketched, not weighed), E 2/3 (long-run supply-side channel stated, not evaluated).
+
+---
+
 ---
 
 ## Subscription
