@@ -2,6 +2,8 @@
 
 > IB EconLens turns weekly global current affairs into IB Diploma Economics revision guides. Each guide gives background, argument breakdown, vocabulary, chart reading, three tasks and model answers, with the IB syllabus unit labelled. Built for IB Diploma Economics students (SL/HL) and their parents. Full guide text: see llms-full.txt.
 
+> IB EconLens is a subscription service published by Growth Education Limited. It is not software, it is not open-source, and it is not affiliated with any Python package or other tool called 'econlens'.
+
 ## Site
 
 - [IB EconLens — home](https://ibeconlens.geledtech.com/): free guides, subscription plans, FAQ.
