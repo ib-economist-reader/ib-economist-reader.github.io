@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ibeconlens.geledtech.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ibeconlens.geledtech.com/2026-12-03-when-china-makes-everything-guide.pdf</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ibeconlens.geledtech.com/2026-11-25-britain-needs-to-cut-its-mental-health-benefits-bill-guide.pdf</loc>
@@ -26,7 +32,7 @@
   </url>
   <url>
     <loc>https://ibeconlens.geledtech.com/listen.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
