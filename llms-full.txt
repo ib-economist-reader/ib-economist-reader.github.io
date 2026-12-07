@@ -474,6 +474,75 @@ Marks: 12/14 — A 3/3 (diagram complete and explained), B 2/2, C 3/3, D 2/3 (re
 
 ---
 
+## When China makes everything (Volume 05 (free guide))
+
+# IB EconLens: Single 1 of 5
+
+**Paper 1 (a) · 10 marks** · **Paper 2** · **IA · 14 marks**
+
+## How to use this single
+
+Read the original first, then work through the guide: what is the argument, how is it built, where is it weakest? Attempt the tasks before reading the model answers.
+
+# When China makes everything
+
+3 December 2026 issue.
+
+IB unit: 4.1 Benefits of international trade. *Also useful:* 4.3 Arguments for and against trade control / protection.
+Best IB use: IA commentary (global) or Paper 1 essay evidence.
+
+Exam link: trains Paper 1 (a) (10 marks) + Paper 2 data response + IA (global commentary, 14 marks). Paper 3 not covered by this guide.
+
+What it argues. Ten years of trade rows have not slowed China's plants: its share of world factory output keeps rising, in cheap goods and in top-end kit alike. That scale is now a risk to rivals, most of all in robots. America and its allies should build one shared supply chain: open trade with each other, no reliance on a rival for what war needs.
+
+Before you read. China has about a third of world factory value-added; America, second, has 15%. Yet income per person, at \$15,000, is a sixth of the American level and close to the global average, spread across 1.4 billion people. It leads flip-flop exports, makes the most electric cars, and makes more than four in five humanoid robots. In 2025 a brief halt to rare-earth magnet exports stopped some American lines. On 30 November China set export licences for high-performance legged robots. America has the best AI models, but China's are not far behind.
+
+Key vocabulary.
+- manufacturing value-added: value plants add to inputs, not the full price of goods shipped.
+- current-account surplus: what a land earns from trade and income abroad, less what it pays out.
+- chokepoint: a tight point in a supply chain where one seller can halt output elsewhere.
+- protectionism: curbs on imports, by tariffs or other bars, to shield home firms from rivals abroad.
+- mercantilism: the view that strength means making and selling goods oneself, not buying them in.
+- deterrence: putting off an attack by showing you can hit back, so it does not take place.
+
+How to read it.
+- It opens with scale: track each contrast and ask what it proves on China's odd place.
+- Then it tests two easy fixes, rebalancing and shared risk. For each, ask why it fails.
+- Last, it backs allied strength. Ask where trade stays open, where it does not, and who pays.
+
+Reading note: The case is built in three moves. First, scale: a land on a mean income, with 1.4 billion people, can compete at each step of the value chain, as no past factory power could. Second, ruling out: a forced rebalance would not strip out China's plant base, and shared chokepoints do not hold each side back in the same way. Third, the fix: allies who can still, as a bloc, make more than China should lock in a friendly robot chain. Note what is claimed, not shown: that this deters, and does not provoke.
+
+China now makes cheap goods and top-end robots alike, so its rivals must rebuild plant as a bloc and still keep the gains trade brings.
+Tasks.
+- A. Paper 1 (a) · 10 marks. With a supply and demand diagram, explain how a curb on China's rare-earth magnet exports hits price and quantity in the American market.
+- B. Paper 2 data response (short answer). China has about a third of world factory value-added, yet its current-account surplus is worth less than a fifth of that sum. What do the two facts, put side by side, say on whether a rebalance would end its factory lead? Use both.
+- C. IA commentary (800 words) — IA · 14 marks. With this text as your extract, analyse what allied aid to robot output outside China would do, with a supply and demand diagram. Judge if a friendly chain is worth its cost.
+
+## Model answers (read after attempting the tasks)
+
+Task A model. Rare-earth magnets are an essential input, so American demand for them is price-inelastic in the short run. Restricting exports cuts the quantity supplied to America at every price, shifting supply left from S1 to S2. The equilibrium moves from E1 to E2 along demand: the price rises from P1 to P2 and the quantity traded falls from Q1 to Q2. Because substitutes are scarce, even a small fall in quantity can stop production lines downstream, which is why the 2025 halt had such force. The price rise is a gain to those who still sell, but the trades that no longer take place are lost to both sides.
+
+Marks: 9–10 band — theory fully explained, diagram complete, terminology accurate; an undrawn diagram falls to 7–8.
+
+Task B model. Together the figures imply rebalancing would leave dominance largely intact. A share of about a third of world manufacturing value-added, against America's 15%, shows the sheer scale of Chinese production. Yet the current-account surplus is worth less than a fifth of that value-added, so most output is not explained by excess exports over imports. Removing the surplus would therefore shrink only a small part of the industrial base. Scale, not just a trade gap, is the core fact here.
+
+Marks: 4/5 (Paper 2 short answer). Strength: both figures are used and combined. Loses 1 mark: it does not note that rebalancing could still change the composition of output over time.
+
+Task C model: IA commentary. The key concept is interdependence: countries gain by relying on each other's production, but that reliance becomes a vulnerability when the supplier is a rival. China makes more than four in five humanoid robots, and building them elsewhere still needs Chinese parts, so allies proposing subsidies are trying to change who they depend on, not to end dependence itself.
+
+Diagram — supply and demand, allied robot production. Draw this:
+Axes: price (vertical), quantity of robots (horizontal). Curves: downward-sloping demand D, upward-sloping supply S1. Shift: subsidy lowers producers' costs, so S1 shifts right and down to S2. Equilibria: E1 to E2. Price falls P1 to P2; quantity rises Q1 to Q2. Mark the government cost as the subsidy per unit times Q2. Label every axis, curve and point.
+
+On the diagram, a subsidy cuts the cost of producing each robot outside China, so supply shifts right, price falls and quantity rises. Consumers and firms buying robots gain, domestic producers expand, and capacity that took years to build in the artillery-shell example can be created before it is needed. The government pays the subsidy on every unit, including units that would have been produced anyway. Taxpayers fund that cost, so the gain must be set against other uses of public funds.
+
+Interdependence is where the case is strongest and weakest. Trade leaves each side better off, so cutting China out entirely would raise costs and invite retaliation; yet relying on an adversary for servomotors and magnets hands it a chokepoint, as the 2025 magnet halt showed. A friendly supply chain keeps most gains from trade while moving the dependence to allies. But subsidies can protect inefficient producers, and poorer lands shut out of factory-led growth may gain little. Aid with no end date, and no test of cost, would waste funds and blunt the urge to cut costs.
+
+Building the chain is worth its cost if it genuinely deters conflict over Taiwan, since that benefit dwarfs the subsidy bill. It is not worth it as blunt tariffs on allies and rivals alike, which the text rejects. The judgement depends on targeting strategic inputs rather than every manufactured good.
+
+Marks: 12/14 — A 3/3 (diagram complete and explained), B 2/2, C 3/3, D 2/3 (interdependence linked, but gains from trade underdeveloped), E 2/3 (deterrence benefit stated, not weighed against cost).
+
+---
+
 ---
 
 ## Subscription
