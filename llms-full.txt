@@ -543,6 +543,73 @@ Marks: 12/14 — A 3/3 (diagram complete and explained), B 2/2, C 3/3, D 2/3 (in
 
 ---
 
+## Low-paid migrants are the latest liability on Britain's balance-sheet (Volume 06 (free guide))
+
+# IB EconLens: Single 1 of 5
+
+**Paper 1 (a) · 10 marks** · **Paper 2** · **IA · 14 marks**
+
+## How to use this single
+
+Read the original first, then work through the guide: what is the argument, how is it built, where is it weakest? Attempt the tasks before reading the model answers.
+
+# Low-paid migrants are the latest liability on Britain's balance-sheet
+
+10 December 2026 issue.
+
+IB unit: 3.6 Fiscal policy (government spending, taxation, fiscal burden of migration). *Also useful:* 3.4 Economics of inequality and poverty.
+Best IB use: IA commentary (macro) — Task C · 14 marks; Paper 1 (b) essay evidence — 15 marks.
+
+Exam link: trains Paper 1 (a) (10 marks) + Paper 2 data response + IA (macro commentary, 14 marks). Paper 3 not covered by this guide.
+
+What it argues. Low-paid migration works like government borrowing: it saves money now, because newcomers pay tax and hold down care wages, but the bill falls due later, when they age and draw on pensions and health care. Delaying settlement — ten years, not five — saves only about £450m in forgone welfare, a small sum against a £10bn lifetime cost for care workers and their dependants. The real fix is to pay care workers more, which costs money now to avoid spending more later.
+
+Before you read. Over 1m people arrived on work-related visas between 2022 and 2024, many in low-paid health and social care jobs. Net immigration fell to 77,000 in the year to June 2026, the lowest (outside the pandemic) since 1997. More than 300,000 people on work visas will now wait ten years, not five, for settlement. The Migration Advisory Committee puts a skilled-visa worker's lifetime net contribution (outside health and social care, fiscal year to 2023) at £689,000, but the top 10% account for 39% of the total. A care worker, by contrast, costs the Treasury £36,000 over a lifetime, and an average adult dependant of a care-visa holder costs £67,000. About 200,000 care workers and dependants were expected to gain settlement between 2026 and 2030 at a lifetime cost of £10bn. Over 40% of care workers today are not British.
+
+Key vocabulary.
+- indefinite leave to remain (ILR): permanent settlement status, which opens access to welfare and, later, citizenship.
+- fiscal balance: government tax revenue less government spending; a deficit when spending is higher.
+- net fiscal contribution: tax paid over a lifetime less benefits and services received.
+- dependant: a family member who arrives with a visa holder and may also use public services.
+- lifetime cost: the total net cost to the state over a person's whole life, not in a single year.
+- fiscal sustainability: whether the state can keep paying its bills without borrowing ever more.
+
+How to read it.
+- It opens with a borrowing analogy: track each step and ask what it proves about timing.
+- Then it tests the numbers: set the £689,000 gain against the £36,000 cost.
+- Last, it tests the policy fix: ask why delaying settlement saves so little.
+
+Reading note: The case is built in three moves. First, the analogy: low-paid migration is like borrowing, cheap now and costly later, because tax arrives early and pensions and health care arrive late. Second, the numbers: high earners pay far more than they cost, low earners cost more than they pay, and averages hide how much depends on a small top slice. Third, the policy test: tighter settlement rules save only a small sum, because most of the cost is pensions and health care in old age, which delay does not remove.
+
+Low-paid migration works like government borrowing: it saves money now, but the bill falls due later, when migrants age and draw on pensions and health care.
+Tasks.
+- A. Paper 1 (a) · 10 marks. With an AD/AS diagram, explain how low-paid migration affects government revenue and spending, and the fiscal balance, over time.
+- B. Paper 2 data response (short answer). A skilled-visa worker contributes a net £689,000 over a lifetime, a care worker costs £36,000, and an average adult dependant of a care-visa holder costs £67,000. What do these figures, taken together, imply about the fiscal case for low-paid migration? Use all three figures.
+- C. IA commentary (800 words) — IA · 14 marks. With this text as your extract, analyse the effect of delaying indefinite leave to remain from five years to ten years on the fiscal cost of low-paid migration, with a diagram. Judge whether the policy improves fiscal sustainability.
+
+## Model answers (read after attempting the tasks)
+
+Task A model. In the short run, low-paid migrants raise the supply of labour, so wages in care work stay low and short-run aggregate supply shifts right, from SRAS1 to SRAS2. Real output rises from Y1 to Y2 and the price level falls from P1 to P2, while the wider tax base lifts government revenue and improves the fiscal balance. Over time the picture reverses: as migrants age, they draw more on pensions and health care, so spending rises without matching revenue, because low-paid workers pay relatively little tax. The fiscal balance worsens: a short-run surplus becomes a growing long-run deficit, which is why the article calls the policy borrowing.
+
+Marks: 9–10 band — theory complete, diagram complete; short-run shift only falls to 7–8.
+
+Task B model. Together the figures imply the fiscal case for low-paid migration is weak, and that the average hides the spread. A skilled-visa worker contributes a net £689,000, but the top 10% account for 39% of the total, so the typical skilled worker contributes far less than the headline average. A care worker costs £36,000 over a lifetime, and each adult dependant adds a further £67,000 of cost, so a care worker with a dependant costs the state about £103,000 in total. The policy therefore only pays if the mix tilts towards high earners; filling care shortages with low-paid workers and dependants is a net lifetime cost, which is why new care-worker visas stopped in 2025.
+
+Marks: 4/5 (Paper 2 short answer). Strength: all three figures are used and combined. Loses 1 mark: the figures are lifetime estimates, sensitive to the employment assumption (68% assumed, 60–65% observed).
+
+Task C model: IA commentary. The key concept is sustainability: whether the state can meet future spending promises without borrowing ever more. Delaying settlement is meant to cut the fiscal cost of low-paid migration, but the figures show it barely touches the real bill.
+
+Diagram — tax revenue and public spending per migrant over a lifetime. Draw this:
+Axes: time since arrival in years (horizontal), pounds per year (vertical). Curves: tax revenue, rising with earnings in working years then falling at retirement; public spending, low at first then rising steeply in old age as pensions and health care grow. Mark the crossover where spending first exceeds revenue, and shade the early surplus and the later deficit. Label every axis, curve, point and shaded area.
+
+On the diagram, a migrant's lifetime has two phases. In working years, tax revenue sits above public spending: the surplus area is the fiscal gain the state enjoys now. After retirement, spending rises above revenue: the deficit area is the bill that falls due later. Delaying ILR shifts only the small welfare part of the spending curve, so it trims early spending but leaves the steep late rise in pensions and health care untouched. The deficit area barely shrinks.
+
+Sustainability is where the policy fails its own test. A sustainable position needs the lifetime surplus to cover the lifetime deficit, or the state must borrow the difference. Here the deficit dominates: a care worker costs £36,000 over a lifetime, an adult dependant a further £67,000, and the state still has to feed and care for a migrant in retirement. Delaying settlement does not change the arithmetic; it only changes when the state starts paying benefits. Worse, it may shrink the revenue curve: evidence from Denmark suggests stricter rules lower employment, while evidence from France and Germany suggests citizenship raises wages and employment. If delayed settlement cuts earnings, the surplus area shrinks too. Paying care workers more would lift earnings and tax, but it costs money now; the policy improves sustainability only at the margin, by £450m against £10bn.
+
+Marks: 12/14 — A 3/3, B 2/2, C 3/3, D 3/3, E 2/3 (counter-case not weighed).
+
+---
+
 ---
 
 ## Subscription
