@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ibeconlens.geledtech.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://ibeconlens.geledtech.com/2026-12-17-disney-world-and-the-paradox-at-the-heart-of-americas-economy-guide.pdf</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://ibeconlens.geledtech.com/2026-12-10-low-paid-migrants-are-the-latest-liability-on-britains-balance-sheet-guide.pdf</loc>
@@ -38,7 +44,7 @@
   </url>
   <url>
     <loc>https://ibeconlens.geledtech.com/listen.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
