@@ -495,7 +495,7 @@ Exam link: trains Paper 1 (a) (10 marks) + Paper 2 data response + IA (global co
 
 What it argues. Ten years of trade rows have not slowed China's plants: its share of world factory output keeps rising, in cheap goods and in top-end kit alike. That scale is now a risk to rivals, most of all in robots. America and its allies should build one shared supply chain: open trade with each other, no reliance on a rival for what war needs.
 
-Before you read. China has about a third of world factory value-added; America, second, has 15%. Yet income per person, at \$15,000, is a sixth of the American level and close to the global average, spread across 1.4 billion people. It leads flip-flop exports, makes the most electric cars, and makes more than four in five humanoid robots. In 2025 a brief halt to rare-earth magnet exports stopped some American lines. On 30 November China set export licences for high-performance legged robots. America has the best AI models, but China's are not far behind.
+Before you read. China has about a third of world factory value-added; America, second, has 15%. Yet income per person, at $15,000, is a sixth of the American level and close to the global average, spread across 1.4 billion people. It leads flip-flop exports, makes the most electric cars, and makes more than four in five humanoid robots. In 2025 a brief halt to rare-earth magnet exports stopped some American lines. On 30 November China set export licences for high-performance legged robots. America has the best AI models, but China's are not far behind.
 
 Key vocabulary.
 - manufacturing value-added: value plants add to inputs, not the full price of goods shipped.
@@ -607,6 +607,75 @@ On the diagram, a migrant's lifetime has two phases. In working years, tax reven
 Sustainability is where the policy fails its own test. A sustainable position needs the lifetime surplus to cover the lifetime deficit, or the state must borrow the difference. Here the deficit dominates: a care worker costs £36,000 over a lifetime, an adult dependant a further £67,000, and the state still has to feed and care for a migrant in retirement. Delaying settlement does not change the arithmetic; it only changes when the state starts paying benefits. Worse, it may shrink the revenue curve: evidence from Denmark suggests stricter rules lower employment, while evidence from France and Germany suggests citizenship raises wages and employment. If delayed settlement cuts earnings, the surplus area shrinks too. Paying care workers more would lift earnings and tax, but it costs money now; the policy improves sustainability only at the margin, by £450m against £10bn.
 
 Marks: 12/14 — A 3/3, B 2/2, C 3/3, D 3/3, E 2/3 (counter-case not weighed).
+
+---
+
+## Disney World and the paradox at the heart of America's economy (Volume 07 (free guide))
+
+# IB EconLens: Single 1 of 5
+
+**Paper 1 (a) · 10 marks** · **Paper 2** · **IA · 14 marks**
+
+## How to use this single
+
+Read the original first, then work through the guide: what is the argument, how is it built, where is it weakest? Attempt the tasks before reading the model answers.
+
+# Disney World and the paradox at the heart of America's economy
+
+17 December 2026 issue.
+
+IB unit: 2.5 Price discrimination (elasticity of demand). *Also useful:* 3.4 Economics of inequality and poverty.
+Best IB use: IA commentary (micro) — Task C · 14 marks; Paper 1 (a) explanation — 10 marks.
+
+Exam link: trains Paper 1 (a) (10 marks) + Paper 2 data response + IA (micro commentary, 14 marks). Paper 3 not covered by this guide.
+
+What it argues. Price discrimination lets Disney serve very different guests at once, capturing spending from those willing to pay while keeping the cheapest tickets almost unchanged. The park feels worse than it is, and the same perception gap colours how people see the American economy. What stings is not the price but the sight of others paying for something better: comparison steals the joy.
+
+Before you read. A Single Pass for the most popular rides costs $13-$25 per person; a Multi Pass for other rides costs up to $45. In 2025 attendance was about a sixth lower than in 2019, yet standby queues are shorter than before the pandemic. Between 2019 and 2025 spending per guest at Disney's American parks rose by 59% while consumer prices rose 26%; the cheapest day tickets have risen by less than inflation over the past decade. In 2010 the parks earned 17% of operating profit at 12% margins; now they produce roughly half of it, with margins doubled, after $10bn invested in American resorts and ships in the past three years and $60bn planned worldwide to 2033; about 80,000 people work at Disney World, America's largest single-site employer. Until April 2025 the merge at each ride took several prepaid guests for every one from standby; now the ratio can be as low as one to one.
+
+Key vocabulary.
+- price discrimination: charging different consumers different prices for the same product.
+- consumer surplus: the difference between willingness to pay and price paid.
+- price elasticity of demand (PED): the responsiveness of quantity demanded to a change in price.
+- income elasticity of demand (YED): the responsiveness of quantity demanded to a change in income.
+- market power: a firm's ability to set price above marginal cost.
+- revealed preference: what consumers' actual choices reveal about their preferences.
+
+How to read it.
+- It opens with a puzzle: a crowded, complicated, costly park — yet the measures say otherwise.
+- Then it shows the mechanism: tiered prices sort guests by willingness to pay.
+- Last, it tests the feeling: does the resentment come from the price, or from watching others skip the queue?
+
+Reading note: The case is built in three moves. First, the personal opening: a 7am phone booking and a maze of passes — the reader feels the frustration before any theory appears. Second, the evidence: attendance down by a sixth, shorter standby queues, base tickets rising by less than inflation. Third, why the feeling persists: a two-tier experience, visible in the queue beside your own, makes people compare — backed by a 2016 study of air rage.
+
+Price discrimination lets Disney serve very different guests at once, capturing spending from those willing to pay while keeping the cheapest tickets almost unchanged.
+Tasks.
+- A. Paper 1 (a) · 10 marks. Use a price discrimination diagram to explain how charging different prices to different guests affects Disney's revenue and consumer surplus.
+- B. Paper 2 data response (short answer). Spending per guest rose 59% between 2019 and 2025 while consumer prices rose 26%. What do these figures imply about real spending per guest? Show your working.
+- C. IA commentary (800 words) — IA · 14 marks. With this text as your extract, analyse how price discrimination affects different groups of consumers at Disney World, with a diagram, and judge whether the practice is fair.
+
+## Model answers (read after attempting the tasks)
+
+Task A model. With a single price, Disney must choose between a high price that excludes low-income families and a low price that leaves money on the table. Price discrimination splits the market: guests with inelastic demand pay $13-$25 for a Single Pass or up to $45 for a Multi Pass, while guests with elastic demand pay only the base ticket and queue in standby. On a diagram, draw demand for each group separately; each pays its own price, so total revenue is the sum of the two rectangles, larger than the single-price rectangle. Some consumer surplus is transferred to Disney as producer surplus, but the low-price group's surplus is protected — they still enter at the base ticket — so total welfare can rise if the extra revenue funds shorter queues.
+
+Marks: 9–10 band — theory complete, diagram complete, both groups explained; a single-price diagram falls to 7–8.
+
+Task B model. Real spending per guest rose by about 26%: 1.59 / 1.26 = 1.26 — guests are genuinely spending about a quarter more per visit in real terms.
+
+Marks: 4/5 (Paper 2 short answer). Strength: the deflation is shown and interpreted. Loses 1 mark: the figures cover Disney's American parks, not Disney World alone.
+
+Task C model: IA commentary. The key concept is equity: whether charging different guests different prices for the same park is fair — the practice is efficient, but its fairness depends on which guest you are and what you can afford to pay.
+
+Diagram — price discrimination across two groups. Draw this:
+Two demand curves side by side: steep (inelastic) for time-poor guests, flat (elastic) for price-sensitive guests. Mark P1 with Q1 on the first, P2 with Q2 on the second. Shade each revenue rectangle and remaining consumer surplus. Label every axis, curve, price, quantity and area.
+
+On the diagram, the two groups face different prices because their elasticities differ. Time-poor guests have inelastic demand for skipping the queue, so Disney charges them $13-$25 per ride, or up to $45 for a Multi Pass; price-sensitive guests pay only the base ticket and wait in standby, trading time for money.
+
+The welfare effects split by group. High-price guests gain time and certainty, and the surplus they give up becomes Disney's revenue — revenue that funds the $10bn of investment that shortens queues for everyone, including standby guests. Low-price guests keep the base ticket, which has risen by less than inflation over the past decade, so they are not priced out; they simply pay with time instead of money. The squeezed group is in the middle: guests who can afford neither the pass nor a long wait. And the 59% rise in spending per guest between 2019 and 2025 against 26% inflation shows the model extracts more from those who can pay, while the protected base ticket keeps the park open to those who cannot.
+
+Equity is where the judgement turns. In one sense the practice is fair: nobody is forced to buy a pass, standby remains free, the base ticket is protected, and the extra revenue funds $10bn of investment. But fairness is also about treatment, not only outcomes: guests watch others walk past them in the same queue, and a 2016 study found economy-class outbursts several times likelier on planes with a first-class cabin. Disney's model is efficient, but it fails the test of perceived fairness, because the inequality is visible at the point of consumption. That gap — between what the measures show and what people feel — is the same paradox at the heart of the American economy, and it explains the anger.
+
+Marks: 12/14 — A 3/3, B 2/2, C 3/3, D 3/3, E 2/3 (counter-case stated, not weighed).
 
 ---
 
